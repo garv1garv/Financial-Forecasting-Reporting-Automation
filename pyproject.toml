@@ -1,0 +1,15 @@
+[project]
+name = "financial-forecasting-automation"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "openpyxl>=3.1",
+  "matplotlib>=3.8",
+  "typer>=0.12",
+  "pydantic>=2.7"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"] 
